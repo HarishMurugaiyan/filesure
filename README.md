@@ -4,7 +4,7 @@
 
 FileSure is a browser-based company intelligence workspace designed to search, validate, compare and manage Indian company records using CSV files.
 
-🌐 **Live Website:** [https://harishmurugaiyan.github.io/filesure/](https://harishmurugaiyan.github.io/filesure/)
+🌐 **Live Website:** [Open FileSure](https://harishmurugaiyan.github.io/filesure/)
 
 ## Application Preview
 
